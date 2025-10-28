@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  postgis: 
+    image: postgis/postgis:17-3.5
+    container_name: postgis-crime
+    environment:
+      POSTGRES_DB: crime_db
+      POSTGRES_PASSWORD: alert2025
+      POSTGRES_USER: crime
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgis_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  postgis_data:
