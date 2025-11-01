@@ -9,7 +9,7 @@ class Report extends Model
     use HasFactory;
 
     protected $fillable = [
-        'user_id','title','description','type','lat','lng','address','area_code','province','district','ward','street','source','attachments','status','reported_at','geom'
+        'user_id','title','description','type','lat','lng','address','area_code','province','district','ward','street','source','attachments','status','severity','reported_at','geom'
     ];
 
     protected $casts = [
